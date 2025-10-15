@@ -1,0 +1,15 @@
+[build]
+  base = "my-app"
+  publish = "my-app/dist"
+  command = "npm ci && npm run build"
+
+# Opt-in to Node 18+ build image if needed
+[build.environment]
+  NODE_VERSION = "18"
+
+# SPA fallback is handled by my-app/public/_redirects
+# If you prefer toml redirects, uncomment below
+# [[redirects]]
+#   from = "/**"
+#   to = "/index.html"
+#   status = 200
